@@ -1,0 +1,46 @@
+{
+  "repo": "discourse-ai-forums-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "discourse_ai_forums.parquet",
+      "rows": 640110,
+      "bytes": 153027740,
+      "columns": [
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "record_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "disclosure",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "forum",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "score",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "reactions",
+          "type": "VARCHAR[]"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
